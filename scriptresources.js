@@ -284,17 +284,16 @@ async function loadlink(){
             })
         }
     } catch (e){
-        alert("Clipboard reading failed. This often happens on the first time when it asks for permission to read the clipboard.")
+        alert("Clipboard reading failed. This often happens on the first time when it asks for permission to read the clipboard, or if you are using the offline version.")
         console.log(e);
         
     }
     
 }
 try {
-    // gohere NOW why is this not working at least on macos it isn't
     document.getElementById("loadlink").addEventListener("click", loadlink)
 } catch (e) {
-    console.log(e);
+    // console.log(e);
 }
 
 
