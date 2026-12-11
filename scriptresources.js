@@ -160,7 +160,7 @@ if (varDefined("aristocrat_sentences")) {
 const victorylistbox = document.getElementById("victorylist")
 
 var victoriesshowing = false
-if (!window.location.href.split("#")[0].endsWith("index.html")) {
+if (!window.location.href.split("#")[0].endsWith("index.html") || window.location.href.endsWith("/ciphercrypt/") || window.location.href.endsWith("/ciphercrypt")) {
     window.onbeforeunload = function(event){
         this.event.preventDefault()
         event.returnValue = true
