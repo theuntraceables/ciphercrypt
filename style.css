@@ -1,0 +1,176 @@
+button{
+    cursor:pointer;
+    background-color: cadetblue;
+    border: none;
+    text-align: center;
+    padding: 5px;
+    border-radius: 12px;
+}
+div{
+    display: inline;
+}
+p{
+    display: inline;
+}
+*{
+    font-family: monospace;
+}
+a{
+    color:blue;
+    text-decoration: none;
+}
+.input_box{
+    resize: none;
+    width:25px;
+    height:25px;
+    position:relative;
+    top:35px;
+    right:15px;
+}
+.input_box_2{
+    resize: none;
+    width:25px;
+    height:25px;
+    position:relative;
+    top:35px;
+    right:15px;
+    left:5px;
+    font-size:20px;
+}
+.occurrence_label{
+    position: relative;
+    top:55px;
+    right:40px;
+    width:0px;
+    height:0px;
+    color:rgb(255, 106, 0);
+}
+.input_boxes{
+    font-size: 25px;
+    cursor: default;
+    user-select: none;
+}
+.input_boxes textarea{
+    cursor: pointer;
+}
+#youwon{
+    display: none;
+}
+#promptboxmain{
+    color:rgb(23, 23, 23);
+    font-weight:bold;
+}
+#grindmessage{
+    font-size: 25px;
+    color:blue;
+    cursor: default;
+}
+h1{
+    display: inline;
+}
+important{
+    /* I just kinda assumed it would work and it did */
+    /* it's a custom html element thing */
+    font-size:90px;
+    display:block;
+}
+.tutorial_input_box{
+    user-select: none !important;
+    /* does not seem to work?!?! */
+}
+#tutorialprompt{
+    position: fixed;
+    bottom:0px !important;
+    left:0px !important;
+    width:100% !important;
+    background-color: rgb(253, 63, 63) !important;
+    display: flex !important;
+    height:25% !important;
+    justify-content: center;
+    align-items: center;
+    font-size: var(--tutorial_fontsize);
+}
+:root{
+    --tutorial_fontsize: 50px;
+}
+big{
+    font-size: calc(var(--tutorial_fontsize) * 1.5);
+    display: inline;
+}
+#redhint{
+    color:red !important;
+    font-size: 25px !important;
+}
+untouched{
+    color:rgb(11, 220, 209);
+}
+#letterfrequencylister{
+    color:blue;
+}
+#affineinfo{
+    display: block;
+    width: fit-content;
+    max-width: 20%;
+    height: 50%;
+    position: absolute;
+    right:0px;
+    top:25%;
+}
+#labelfor_forcecaps_detector{
+    font-size: 20px;
+    cursor: pointer;
+}
+#forcecaps_detector{
+    cursor: pointer;
+}
+.displayed_message{
+    display: block;
+    font-size: 25px;
+    color: white !important;
+    font-family: monospace;
+    background-color: rgb(16, 142, 100) !important;
+    height: 25% !important;
+    width: 95% !important;
+    left: 2.5%;
+    position: fixed;
+    bottom: 0%;
+    overflow-y: auto;
+    overscroll-behavior-y: none !important;
+    overscroll-behavior-x: none !important;
+}
+.displayed_message button{
+    background-color: transparent !important;
+    font-size: 50px !important;
+    color: red !important;
+    position: sticky;
+    left: 96%;
+    /* right: 3%; */
+    top: 0%;
+}
+.displayed_message div{
+    position: absolute;
+    left: 2%;
+    top: 5%;
+    display: block;
+    width: 90%;
+    height: 95%;
+}
+.displayed_message div p{
+    display: inline;
+}
+body{
+    overflow: auto;
+    overscroll-behavior-y: none !important;
+    overscroll-behavior-x: none !important;
+}
+#cheatbutton{
+    position: fixed;
+    right: 0%;
+    bottom: 0%;
+}
+#victorylist{
+    display: block;
+    width: 75% !important;
+    overflow-wrap: break-word;
+    overflow-x: auto;
+}

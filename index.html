@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cipher Tool</title>
+        <link rel="icon" href="./transparenticon.png">
+        <link rel="stylesheet" href="./style.css">
+    </head>
+    <body>
+        <div id="grindmessage">
+            This trophy>> 🏆 is proof you grinded and got every sentence.<br>
+        </div>
+        <h1>Choose Cryptogram Type:</h1>
+        <br><br>
+        <button id="aristocrat" onclick="window.location.replace('./aristocrat.html')">Aristocrat</button>
+        <button id="aristocrat_tutorial" onclick="window.location.replace('./aristocrat_tutorial.html')">Tutorial</button>
+        <br><br>
+        <button id="aristocratk2" onclick="window.location.replace('./aristocratk2.html')">Aristocrat K2</button><br><br>
+        <button id="patristocrat" onclick="window.location.replace('./patristocrat.html')">Patristocrat</button>
+        <button id="patristocrat_tutorial" onclick="window.location.replace('./patristocrat_tutorial.html')">Tutorial</button>
+        <br><br>
+        <button id="affine" onclick="window.location.replace('./affine.html')">Affine</button>
+        <br><br>
+        <br><br><br>
+        <button id="showcompleted" onclick="showvictories()">List completed sentences</button>
+        <br>
+        <div id="victorylist"></div>
+        <br>
+        <button id="clearprogress" onclick="try_reset_wins()">Reset completed sentences</button>
+        <br><br><br><br>
+        More will be here one day but not right now.
+        <script src="./aristocrat_sentences.js"></script>
+        <script src="./scriptresources.js"></script>
+    </body>
+</html>

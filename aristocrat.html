@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Aristocrat (K1) Tool</title>
+        <link rel="icon" href="./transparenticon.png">
+        <link rel="stylesheet" href="./style.css">
+    </head>
+    <body>
+        <h1>Sentences were obtained from 
+            <a target="_blank" href="https://randomwordgenerator.com/sentence.php">here</a>
+        </h1>(it just gives the strangest sentences sometimes)
+        <br><br>
+        <label id="labelfor_forcecaps_detector" for="forcecaps_detector" title="This will make the sentences more difficult, but this is how the official tests will be.">Capitalize sentences: </label>
+        <input id="forcecaps_detector" type="checkbox" onclick="toggle_forcecaps()" title="This will make the sentences more difficult, but this is how the official tests will be.">
+        <br><br>
+        <b id="idlister">ID NULL:</b>
+        <br>
+        <p id="promptboxmain">you should not be seeing this</p><br>
+        <div id="trybeat">you should not be seeing this</p></div>
+        <h1 id="youwon">Your answer is correct!</h1>
+        
+        <div id="descriptionwrapper">
+            <br><br>
+            <p id="descriptionbox"></p><br>
+        </div>
+        <br id="removemeonwin"><br id="deletemeonwin">
+        <div id="answering_box">
+        </div>
+        <br><br><br><br><br>
+        <button onclick="clearall()" id="clearbutton">Clear Answers</button>
+        <br><br><br>
+        <div id="grindmessage">
+            This trophy>> 🏆 is proof you grinded and got every sentence.<br>
+        </div>
+        <button onclick="rerun()">Rerun to get new sentence</button><br><br>
+        <button onclick="returntomain()">Return to main page</button><br><br>
+        <button onclick="copylink()">Copy link to this puzzle</button><br><br>
+        <button id="loadlink">Load puzzle from copied link</button><br><br>
+        <button onclick="toggleletterfrequencies()" id="letterfrequencybutton">Show letter frequencies</button><br><br>
+        <button onclick="showvictories()">List completed sentences</button><br>
+        <br>
+        <div id="victorylist">
+        </div>
+
+        <div id="cheatbutton">
+            <button onclick="showKeyShortcuts()">Keyboard Shortcuts</button>
+            <button onclick="revealSolution()">Reveal Solution</button>
+        </div>
+
+
+        <script src="./aristocrat_sentences.js"></script>
+        <script src="./scriptresources.js"></script>
+        <script src="./encrypt_functions.js"></script>
+        <script src="./aristocrat_script.js"></script>
+    </body>
+</html>

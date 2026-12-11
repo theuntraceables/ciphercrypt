@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Affine Cipher Tool</title>
+        <link rel="icon" href="./transparenticon.png">
+        <link rel="stylesheet" href="./style.css">
+    </head>
+    <body>
+        <h1>Sentences were obtained from 
+            <a target="_blank" href="https://randomwordgenerator.com/sentence.php">here</a>
+        </h1>(it just gives the strangest sentences sometimes)
+        <span id="affineinfo">
+            <span id="affineinfo_secondary">
+            <br>To solve an Affine Cipher, each letter in the alphabet is assigned a new one(much like an aristocrat.)
+            <br>You <i>could</i> in fact just solve affine ciphers like an aristocrat, but you're <i>supposed</i> to use a formula for each letter.
+            <br>The Affine Cipher decrypt formula is:
+            <br><b>letterindex = A<sup>-1</sup>(y - B)MOD 26</b>
+            <br>where y is alphabet index (starting at 0) of original letter (a = 0, b = 1, c = 2..)
+            <br>If you don't know MOD from math it just means if your resulting number is 26 or greater, subtract 26 until it is less than 26.
+            <br>The resulting number of letterindex should correspond to an alphabet letter.<br><br>
+            </span>
+            <button id="affinebutton" onclick="toggleaffineinfo()">Show Affine Cipher Info</button>
+            <br>
+            Press Alt/Option + c to toggle calculator
+        </span>
+        <br>
+        <br>
+        <span id="hintlister"></span><b id="idlister">ID NULL:</b>
+        <br>
+        <p id="promptboxmain">you should not be seeing this</p><br>
+        <div id="trybeat">you should not be seeing this</p></div>
+        <h1 id="youwon">Your answer is correct!</h1>
+        
+        <div id="descriptionwrapper">
+            <br><br>
+            <p id="descriptionbox"></p><br>
+        </div>
+        <br id="removemeonwin"><br id="deletemeonwin">
+        <div id="answering_box">
+        </div>
+        <br><br><br><br><br>
+        <button onclick="clearall()" id="clearbutton">Clear Answers</button>
+        <br><br><br>
+        <div id="grindmessage">
+            This trophy>> 🏆 is proof you grinded and got every sentence.<br>
+        </div>
+        <button onclick="rerun()">Rerun to get new sentence</button><br><br>
+        <button onclick="returntomain()">Return to main page</button><br><br>
+        <button onclick="copylink()">Copy link to this puzzle</button><br><br>
+        <button id="loadlink">Load puzzle from copied link</button><br><br>
+        <button onclick="toggleletterfrequencies()" id="letterfrequencybutton">Show letter frequencies</button><br><br>
+        <button onclick="showvictories()">List completed sentences</button><br>
+        <br>
+        <div id="victorylist">
+        </div>
+
+
+
+        <div id="cheatbutton">
+            <button onclick="showKeyShortcuts()">Keyboard Shortcuts</button>
+            <button onclick="revealSolution()">Reveal Solution</button>
+        </div>
+        <script src="./aristocrat_sentences.js"></script>
+        <script src="./scriptresources.js"></script>
+        <script src="./encrypt_functions.js"></script>
+        <script src="./affine_script.js"></script>
+    </body>
+</html>
