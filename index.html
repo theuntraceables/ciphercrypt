@@ -22,14 +22,17 @@
         <br><br>
         <button id="affine" onclick="window.location.replace('./affine.html')">Affine</button>
         <br><br>
+        More will be here one day but not right now.
         <br><br><br>
         <button id="showcompleted" onclick="showvictories()">List completed sentences</button>
         <br>
         <div id="victorylist"></div>
         <br>
         <button id="clearprogress" onclick="try_reset_wins()">Reset completed sentences</button>
-        <br><br><br><br>
-        More will be here one day but not right now.
+        <br><br><button id="cleareverything" onclick="try_clear_everything()">Clear <i>all</i> data stored on this site</button>
+        <br><br>
+        Data stored on this site:<br>
+        <textarea id="localstoragelister" readonly></textarea>
         <script src="./aristocrat_sentences.js"></script>
         <script src="./scriptresources.js"></script>
     </body>

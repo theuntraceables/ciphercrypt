@@ -174,3 +174,8 @@ body{
     overflow-wrap: break-word;
     overflow-x: auto;
 }
+#localstoragelister{
+    width: 500px;
+    height: 300px;
+    resize: none;
+}

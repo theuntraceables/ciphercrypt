@@ -44,9 +44,21 @@ function reset_wins(){
     victoriesshowing = false;
 }
 function try_reset_wins(){
-    if (confirm("Reset completed sentences?") && confirm("This will clear ALL progress!") && confirm("You're sure you want to do this?") && confirm("Fully sure?") && confirm("Last chance to change your mind!")) {
+    if ((wins.length == 0 ? confirm("You haven't completed any sentences, reset anyways?") && confirm("If somehow the sentences you completed are inexplicably corrupted, this will reset that data.") : (confirm("Reset completed sentences?")) && confirm("This will clear ALL progress!") && confirm("You're sure you want to do this?") && confirm("Fully sure?") && confirm("Last chance to change your mind!"))) {
         reset_wins();
     }
+}
+function try_clear_everything() {
+    var stringof_localstorage = getLocalStorageString();
+    if (confirm(`Clear data (listed below)?\n${stringof_localstorage}`) && confirm("There's no turning back from this!")) {
+        alert("Take one last look at the data you're destroying before you destroy it! This will be the last confirmation!");
+        if (confirm(getLocalStorageString())) {
+            localStorage.clear()
+            alert("It is now gone you are never getting it back it's gone FOREVER DO YOU MISS IT IT'S TOO LATE YOUR DATA IS GONE")
+            listLocalStorageToTheRespectiveElement();
+        }
+    }
+    
 }
 
 function grindComplete() {
@@ -112,10 +124,31 @@ function objectToString(object) {
     }
     return returnvalue + "}";
 }
+function getLocalStorageString() {
+    var returnValue = "(var) localStorage = {"
+    var foundsomething = false;
+    for (const key in localStorage) {
+        if (key != "key" && key != "removeItem" && key != "length" && key != "getItem" && key != "clear" && key != "setItem") {
+            returnValue += `${foundsomething ? "," : ""}\n        "${key}": "${localStorage[key]}"`
+            foundsomething = true;
+        }
+    }
+    if (!foundsomething) {
+        returnValue += "\n        NONE FOUND"
+    }
+    returnValue += "\n}"
+    return returnValue;
+}
 function sortObject(object) {
     return Object.fromEntries(Object.entries(object).sort());
 }
-
+function listLocalStorageToTheRespectiveElement() {
+    try {
+        document.getElementById("localstoragelister").innerText = objectToString(localStorage);
+        alert
+    } catch {}
+}
+listLocalStorageToTheRespectiveElement();
 
 
 function update_wins(){
@@ -160,7 +193,7 @@ if (varDefined("aristocrat_sentences")) {
 const victorylistbox = document.getElementById("victorylist")
 
 var victoriesshowing = false
-if (!window.location.href.split("#")[0].endsWith("index.html") || window.location.href.endsWith("/ciphercrypt/") || window.location.href.endsWith("/ciphercrypt")) {
+if (!(window.location.href.split("#")[0].endsWith("index.html") || window.location.href.endsWith("/ciphercrypt/") || window.location.href.endsWith("/ciphercrypt"))) {
     window.onbeforeunload = function(event){
         this.event.preventDefault()
         event.returnValue = true
