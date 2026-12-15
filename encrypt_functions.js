@@ -128,7 +128,7 @@ function encryptToAffine(decryptedsolution){
     A = a
     B = b
     for(let i = 0; i < main_alphabetlist.length; i++){
-        console.log(`letter ${main_alphabetlist[i]}, index ${indexOfLetter(main_alphabetlist[i])}, ${(a*indexOfLetter(main_alphabetlist[i]) + b) % 26}`)
+        // console.log(`letter ${main_alphabetlist[i]}, index ${indexOfLetter(main_alphabetlist[i])}, ${(a*indexOfLetter(main_alphabetlist[i]) + b) % 26}`)
         aristocrat_key[
             main_alphabetlist[
                 (a*indexOfLetter(main_alphabetlist[i]) + b) % 26

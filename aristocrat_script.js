@@ -5,7 +5,6 @@ console.log(`Sentence index is ${sentence_index} out of 0-${aristocrat_sentences
 var solution = aristocrat_sentences[sentence_index]
 
 var current_description = aristocrat_descs[sentence_index]
-var all_caps = false;
 
 function returntomain(){
     if(!winned){

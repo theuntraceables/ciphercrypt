@@ -164,6 +164,7 @@ function update_wins(){
         }
     }
 }
+var all_caps = false;
 
 function toggle_forcecaps() {
     alert("You will need to refresh the page/re-run the cryptogram tool to update this change.")

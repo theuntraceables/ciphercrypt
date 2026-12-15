@@ -29,11 +29,15 @@ function toggleaffineinfo(){
     }
 }
 
-
+detect_forcecaps()
 
 
 console.log(`Sentence index is ${sentence_index} out of 0-${aristocrat_sentences.length-1}`)
 var solution = aristocrat_sentences[sentence_index]
+
+if (all_caps) {
+    solution = solution.toUpperCase();
+}
 
 var current_description = aristocrat_descs[sentence_index]
 
